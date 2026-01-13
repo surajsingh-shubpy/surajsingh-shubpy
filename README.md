@@ -22,13 +22,13 @@ const surajSingh = {
     code: ["JavaScript", "TypeScript", "HTML", "CSS"],
     technologies: {
         frontEnd: {
-            js: ["React", "Next.js", "Redux", "Zustand"],
+            js: ["React", "Next.js 16", "Redux", "Zustand"],
             css: ["Tailwind CSS", "Material UI", "Styled Components", "SASS"]
         },
         tools: ["Git", "VS Code", "Figma", "Postman", "Vercel"],
         databases: ["MongoDB", "Firebase", "PostgreSQL"]
     },
-    currentFocus: "Building scalable web applications with Next.js",
+    currentFocus: "Building production-ready web applications",
     funFact: "I debug with console.log and I'm proud of it! 😄"
 };
 ```
@@ -38,7 +38,7 @@ const surajSingh = {
 ### 🎯 What I'm up to:
 
 - 🔭 Working at **Shubpy Solution Pvt. Ltd.** as Frontend Developer
-- 🌱 Currently mastering **Next.js 14 & Server Components**
+- 🌱 Currently exploring **AI Integration & Web3 Technologies**
 - 👯 Looking to collaborate on **Open Source Projects**
 - 💬 Ask me about **React, Next.js, TypeScript, Tailwind CSS**
 - ⚡ Fun fact: **I turn coffee into code! ☕**
